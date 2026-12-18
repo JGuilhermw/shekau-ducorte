@@ -31,3 +31,14 @@ test('sem rolagem horizontal', async ({ page }) => {
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
   expect(overflow).toBeLessThanOrEqual(0);
 });
+
+test('galeria carrega as 6 fotos', async ({ page }, info) => {
+  await page.goto('/#trabalhos');
+  const imgs = page.locator('.gallery img');
+  await expect(imgs).toHaveCount(6);
+  for (const img of await imgs.all()) {
+    await img.scrollIntoViewIfNeeded();
+    await expect.poll(() => img.evaluate(i => i.complete && i.naturalWidth)).toBeGreaterThan(0);
+  }
+  await page.locator('.gallery').screenshot({ path: `shots/${info.project.name}-gallery.png` });
+});
