@@ -11,7 +11,7 @@
   <meta name="theme-color" content="#CFCBC2">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316111C'/%3E%3Cpath d='M5 24 27 8' stroke='%237C2FF0' stroke-width='3'/%3E%3C/svg%3E">
   <link rel="preload" href="fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -36,6 +36,11 @@
         </svg>
       </h1>
 
+      <figure class="hero__photo">
+        <img src="img/freestyle-platinado.webp" width="527" height="666" alt="Cliente de perfil com cabelo platinado e um freestyle riscado na lateral">
+        <figcaption>Freestyle no platinado, feito na cadeira do Shekau</figcaption>
+      </figure>
+
       <div class="hero__body">
         <p class="hero__lead">Barbeiro em Caxias – MA. Degradê no zero, navalha na nuca e freestyle desenhado à mão, um cliente por vez.</p>
         <div class="hero__actions">
@@ -51,12 +56,6 @@
         <a class="link" href="https://www.instagram.com/shekau_ducorte/" target="_blank" rel="noopener">Mais no Instagram</a>
       </div>
       <ul class="gallery__track" aria-label="Fotos de cortes">
-        <li>
-          <figure>
-            <a href="https://www.instagram.com/shekau_ducorte/" target="_blank" rel="noopener"><img src="img/freestyle-platinado.webp" width="527" height="666" loading="lazy" alt="Freestyle no platinado, feito por Shekau"></a>
-            <figcaption>Freestyle no platinado</figcaption>
-          </figure>
-        </li>
         <li>
           <figure>
             <a href="https://www.instagram.com/shekau_ducorte/" target="_blank" rel="noopener"><img src="img/nevou.webp" width="527" height="666" loading="lazy" alt="Nevou, feito por Shekau"></a>
@@ -124,9 +123,14 @@
         <p>Nenhum freestyle sai igual ao outro. Passe o dedo ou o mouse na faixa abaixo e risque o seu.</p>
       </div>
       <div class="pad" aria-label="Área para desenhar um risco">
+        <svg class="pad__head" viewBox="0 0 400 300" aria-hidden="true">
+          <path d="M132 300 L128 262 C104 228 98 168 122 126 C150 76 214 58 268 74 C306 86 330 116 334 150 C336 164 334 176 340 188 L352 210 C356 218 350 222 342 222 L340 238 C338 252 322 256 306 254 L300 276 L304 300" />
+          <path class="pad__ear" d="M214 168 C200 160 196 196 212 202" />
+          <path class="pad__line" d="M134 140 C170 112 236 104 300 128" />
+        </svg>
         <canvas id="pad"></canvas>
         <button class="pad__clear" type="button" hidden>Apagar risco</button>
-        <p class="pad__hint">Risque aqui</p>
+        <p class="pad__hint">Risque na lateral</p>
       </div>
       <a class="link link--dark" href="https://www.instagram.com/shekau_ducorte/" target="_blank" rel="noopener">Os trabalhos de verdade estão no @shekau_ducorte</a>
     </section>
@@ -152,10 +156,12 @@
     </section>
   </main>
 
+  <a class="dock" href="https://shekaubarbers.booksy.com" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">Agendar no Booksy</a>
+
   <footer class="foot">
     <p>Shekau duCorte, Caxias – MA</p>
   </footer>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>

@@ -35,7 +35,7 @@ requestAnimationFrame(() => {
     const dist = Math.hypot(b.x - a.x, b.y - a.y);
     const speed = dist / Math.max(b.t - a.t, 1);
     ctx.lineWidth = Math.max(2, 9 - speed * 3);
-    ctx.strokeStyle = "#F2C230";
+    ctx.strokeStyle = "#BE9BFF";
     ctx.beginPath();
     ctx.moveTo(a.x, a.y);
     ctx.lineTo(b.x, b.y);
@@ -68,4 +68,16 @@ requestAnimationFrame(() => {
 
   resize();
   window.addEventListener("resize", resize);
+})();
+
+// Botão fixo de agendar no celular: aparece quando o botão do topo sai da tela.
+(() => {
+  const dock = document.querySelector(".dock");
+  const heroCta = document.querySelector(".hero .btn");
+  const foot = document.querySelector(".onde");
+  if (!dock || !heroCta || !("IntersectionObserver" in window)) return;
+  let heroVisible = true, footVisible = false;
+  const sync = () => dock.classList.toggle("is-on", !heroVisible && !footVisible);
+  new IntersectionObserver(([e]) => { heroVisible = e.isIntersecting; sync(); }).observe(heroCta);
+  new IntersectionObserver(([e]) => { footVisible = e.isIntersecting; sync(); }).observe(foot);
 })();
