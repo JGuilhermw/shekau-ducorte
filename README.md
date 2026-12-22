@@ -2,7 +2,7 @@
 
 Site do barbeiro Shekau duCorte (Caxias – MA). HTML, CSS e JS puros, publicado no GitHub Pages.
 
-- Agendamento: https://shekaubarbers.booksy.com
+- Agendamento: Direct do Instagram (https://ig.me/m/shekau_ducorte)
 - Instagram: [@shekau_ducorte](https://www.instagram.com/shekau_ducorte/)
 
 ## Rodar e testar
@@ -12,6 +12,6 @@ npm install
 npx playwright test
 ```
 
-Componentes adaptados do 21st.dev: galeria em tiras que abrem ("Image Gallery") e faixa dupla cruzada (categoria Marquee), reescritos em HTML/CSS puro.
+Componentes adaptados do 21st.dev: galeria em tiras que abrem ("Image Gallery") e faixa rolante (categoria Marquee), reescritos em HTML/CSS puro.
 
-Os testes (Playwright) checam o título animado, os links do Booksy, a área de risco interativa e se não há rolagem horizontal, no desktop e no celular.
+Os testes (Playwright) checam o título animado, os links de agendamento, a área de riscar (incluindo salvar o desenho) e se não há rolagem horizontal, no desktop e no celular.
